@@ -1,0 +1,15 @@
+Instructions :
+Accident Tracker App
+Add Accidents
+Choose 1 for Vehicle Accident or 2 for Workplace Accident.
+Enter the requested details (date, time, location, severity, people involved, and type-specific info).
+View Records & Statistics
+Choose 3 to see all recorded accidents.
+Choose 4 to view summary statistics (total accidents, severity counts, total people involved).
+Exit the App
+Choose 5 to close the app.
+
+Reference :
+https://youtu.be/Zs342ePFvRI?si=meaUu0AJjR5E4Vbi
+W3 schools 
+
